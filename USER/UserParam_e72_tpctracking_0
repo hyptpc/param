@@ -6,7 +6,7 @@
 #______________________________________________________________________________
 
 ###	TPC
-MinLayerTPC	8
+MinLayerTPC	5
 BeamThroughTPC 		0
 ExclusiveTracking 	0
 
@@ -14,15 +14,16 @@ ExclusiveTracking 	0
 BaselineCorrectionTPC	1
 MaxMultiHitTPC	2000
 MinDeTPC	20
-MinCDeTPC	90
+MinCDeTPC	50
 MinRmsTPC	10
 MinBaseRmsTPC	10
 TimeBucketTPC	15	150
 NumOfTimeBucket	170
 
 ### TPC Clustering cut
+NoiseOffClusterTPC 1 #turn off noise pad : 1 turn on : 0
 MaxYDifClusterTPC 10
-MinClusterDeTPC 90
+MinClusterDeTPC 50
 MinClusterSizeTPC 1
 MaxClusterYPosTPC 3000
 MinClusterYPosTPC -2500
