@@ -25,15 +25,12 @@ NoiseOffClusterTPC 1 #turn off noise pad : 1 turn on : 0
 MaxYDifClusterTPC 10
 MinClusterDeTPC 50
 MinClusterSizeTPC 1
-MaxClusterYPosTPC 3000
-MinClusterYPosTPC -2500
 
 ### TPC Hough Window cut
 MaxHoughWindow 10
 MaxHoughWindowY 10
 
-#VertexScanRange 50
-VertexScanRange 100
+VertexScanRange 200
 
 ### TPC resolution parameter
 ### at 1T
